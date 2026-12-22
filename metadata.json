@@ -1,0 +1,6 @@
+{
+  "name": "location voiture",
+  "description": "تصفح أسطول location voiture لكراء السيارات، الدراجات، الشاحنات والحافلات بأسعار واضحة بالدينار الجزائري (د.ج). تواصل واحجز بسهولة عبر واتساب.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
